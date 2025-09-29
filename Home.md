@@ -27,7 +27,7 @@ GPU Governor Core是一个基于Rust开发的Android GPU调速器，具备以下
 ## 🛠️ 快速开始
 
 ### 1. 配置调速器
-1. 访问WebUI界面（默认 http://localhost:8080）
+1. 访问WebUI界面
 2. 选择适合的预设模式（performance/battery/balance）
 3. 或自定义频率表和调速策略
 4. 保存配置并应用到系统
@@ -54,7 +54,7 @@ graph TB
     
     Monitor --> GPU[GPU设备]
     Detector --> Apps[应用信息]
-    Adjuster --> SysFS[/sys/class/kgsl]
+    Adjuster --> SysFS[sys/class/kgsl]
 ```
 
 ## 🔗 相关链接
@@ -73,5 +73,5 @@ graph TB
 
 ---
 
-**最后更新**: 2024年12月
-**文档版本**: v1.0.0
+**最后更新**: 2025年9月29日
+**文档版本**: v1.0.5
