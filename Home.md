@@ -26,26 +26,13 @@ GPU Governor Core是一个基于Rust开发的Android GPU调速器，具备以下
 
 ## 🛠️ 快速开始
 
-### 1. 安装部署
-```bash
-# 克隆项目
-git clone https://github.com/your-repo/GPU-Governor-Core.git
-cd GPU-Governor-Core
-
-# 安装依赖
-./install.sh
-
-# 启动服务
-./start.sh
-```
-
-### 2. 配置调速器
+### 1. 配置调速器
 1. 访问WebUI界面（默认 http://localhost:8080）
 2. 选择适合的预设模式（performance/battery/balance）
 3. 或自定义频率表和调速策略
 4. 保存配置并应用到系统
 
-### 3. 游戏优化
+### 2. 游戏优化
 - 系统自动检测游戏应用并切换到游戏模式
 - 可在游戏列表中添加自定义游戏
 - 为每个游戏配置专门的优化策略
